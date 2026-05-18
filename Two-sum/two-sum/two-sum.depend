@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1779119361 source:e:\learning-2026\cp-blind75\two-sum\two-sum\main.cpp
+	<iostream>
+	<vector>
+	<unordered_map>
+	<algorithm>
+
